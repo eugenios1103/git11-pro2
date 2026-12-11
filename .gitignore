@@ -1,5 +1,13 @@
 ### IntelliJ IDEA ###
 out/
+.env
+**/*.log
+
+
+
+
+
+
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
